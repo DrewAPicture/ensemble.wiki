@@ -1,1 +1,1 @@
-Ensemble requires WordPress 4.9 and PHP 5.5 minimum. If either or both requirements are not met, Ensemble will fail to full activate, however it will not prevent your WordPress site from continuing to work as normal.
+Ensemble requires **WordPress v4.9** and **PHP v5.5** minimum. If either or both requirements are not met, Ensemble will fail to full activate, however it will not prevent your WordPress site from continuing to work as normal.
